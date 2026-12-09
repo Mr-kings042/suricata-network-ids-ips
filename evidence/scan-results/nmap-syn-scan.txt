@@ -1,0 +1,8 @@
+# Nmap 7.94 scan initiated Wed Dec  9 13:18:39 2026 as: nmap -sS -p 1-1000 --reason -oN nmap-syn-scan.txt 192.168.100.10
+Nmap scan report for 192.168.100.10
+Host is up, received arp-response (0.00079s latency).
+All 1000 scanned ports on 192.168.100.10 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 08:00:27:48:1B:C4 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Wed Dec  9 13:18:55 2026 -- 1 IP address (1 host up) scanned in 16.26 seconds

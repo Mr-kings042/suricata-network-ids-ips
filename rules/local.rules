@@ -1,0 +1,2 @@
+alert tcp any any -> $HOME_NET any (msg:"LOCAL ALERT: Possible TCP SYN Port Scan"; flags:S; flow:stateless; detection_filter: track by_src, count 20, seconds 10; sid:1000002; rev:2;)
+ alert icmp any any -> $HOME_NET any (msg:"LOCAL ALERT: ICMP Echo Request Detected"; itype:8; sid:1000001; rev:2;)

@@ -1,0 +1,17 @@
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw Suricata logs - keep selected evidence extracts instead
+fast.log
+eve.json
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
